@@ -16,7 +16,7 @@ Trabalho com tecnologia aplicada a processos de negócio: levanto a necessidade 
 
 ## Projetos em destaque
 
-- [TaxLens](https://github.com/Hideki77777/taxLens): simulador da Reforma Tributária (CBS, IBS e Imposto Seletivo) com Next.js e motor de cálculo em Python. Feito em dupla.
+- [TaxLens](https://github.com/Hideki77777/taxLens): simulador da Reforma Tributária (CBS, IBS e Imposto Seletivo) com Next.js e motor de cálculo em Python. Feito em dupla, em hackathon. [Demonstração](https://tax-lens-xi.vercel.app)
 - [Fokus](https://github.com/Hideki77777/fokuss): temporizador Pomodoro em JavaScript puro.
 
 ## Contato
