@@ -2,7 +2,7 @@
 
 Trabalho com tecnologia aplicada a processos de negócio: levanto a necessidade com as áreas, desenho o fluxo e entrego a automação ou o sistema. Tenho trajetória no cooperativismo de crédito e hoje estou no desenvolvimento de software, DevOps e automações com IA.
 
-- Estagiário em Desenvolvimento de Software na VG Creative (desde out/2026), contratado para organizar a tecnologia da agência: padronizei o GitHub, os códigos e as hospedagens (VPS com Coolify e Cloudflare), organizei os dados do Perfex CRM e crio automações de prospecção de leads com n8n e atendimento no Chatwoot com a API oficial do WhatsApp.
+- Desenvolvedor de Software na VG Creative (desde out/2026), contratado para organizar a tecnologia da agência: padronizei o GitHub, os códigos e as hospedagens (VPS com Coolify e Cloudflare), organizei os dados do Perfex CRM e crio automações de prospecção de leads com n8n e atendimento no Chatwoot com a API oficial do WhatsApp.
 - Sicoob Credisul (jul/2024 a mai/2026), de Jovem Aprendiz a Assistente de Inovação e Transformação Digital (Dev Jr). Desenvolvi de ponta a ponta a automação que define o primeiro limite de cartão de crédito de novos cooperados, cruzando dados do Bacen, do Serasa e do Sisbr. No setor de inovação, mapeava processos de outras áreas e os automatizava de ponta a ponta, muitas vezes no Zeev (fluxos, formulários e automações).
 - Cursando Análise e Desenvolvimento de Sistemas (Estácio, até ago/2027) e Gestão Financeira. Certificação CPA-20 (ANBIMA).
 
